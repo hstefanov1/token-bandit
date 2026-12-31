@@ -1,4 +1,4 @@
-package io.github.hstefanov1.tokenbandit.api;
+package io.github.hstefanov1.tokenbandit.rest;
 
 import io.quarkus.test.junit.QuarkusTest;
 import org.junit.jupiter.api.Test;

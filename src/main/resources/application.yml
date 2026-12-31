@@ -5,3 +5,7 @@ quarkus:
     level: INFO
   swagger-ui:
     always-include: true
+  smallrye-openapi:
+    info-title: Token-Bandit API
+    info-version: ${quarkus.application.version}
+    servers: http://localhost:8080

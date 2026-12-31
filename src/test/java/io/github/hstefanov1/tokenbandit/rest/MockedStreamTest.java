@@ -1,4 +1,4 @@
-package io.github.hstefanov1.tokenbandit.api;
+package io.github.hstefanov1.tokenbandit.rest;
 
 import io.quarkus.test.junit.QuarkusTest;
 import io.restassured.response.Response;
@@ -29,19 +29,21 @@ class MockedStreamTest {
             .response();
 
         String expected = """
-            data:{"type":"TOKEN","content":"Hello "}
+            data:{"chatId":null,"eventType":"START","content":null}
 
-            data:{"type":"TOKEN","content":"from "}
+            data:{"chatId":null,"eventType":"TOKEN","content":"Hello "}
 
-            data:{"type":"TOKEN","content":"Token "}
+            data:{"chatId":null,"eventType":"TOKEN","content":"from "}
 
-            data:{"type":"TOKEN","content":"Bandit! 🤠 "}
+            data:{"chatId":null,"eventType":"TOKEN","content":"Token "}
 
-            data:{"type":"TOKEN","content":"You said: "}
+            data:{"chatId":null,"eventType":"TOKEN","content":"Bandit! 🤠 "}
 
-            data:{"type":"TOKEN","content":"Hello World!"}
+            data:{"chatId":null,"eventType":"TOKEN","content":"You said: "}
 
-            data:{"type":"DONE","content":null}
+            data:{"chatId":null,"eventType":"TOKEN","content":"Hello World!"}
+
+            data:{"chatId":null,"eventType":"SUCCESS","content":null}
 
             """;
         assertEquals(expected, response.asString());

@@ -1,4 +1,4 @@
-package io.github.hstefanov1.tokenbandit.api;
+package io.github.hstefanov1.tokenbandit.rest;
 
 import io.github.hstefanov1.tokenbandit.llm.LlmProviderType;
 import jakarta.validation.constraints.NotBlank;
@@ -19,7 +19,13 @@ public record ChatRequest(
     LlmProviderType provider,
 
     @Schema(description = "Optional provider-specific settings",
-        examples = "{\"model\": \"claude-sonnet-5-6\", \"maxTokens\": \"1024\"}")
+        examples = """
+            {
+                "sessionKey": "sk-ant-sid02-yC-L32HG...",
+                "orgId": "43b35a61-3f15-4d94-b189-eec863bfb6a8",
+                "chatId": "5bd84f8d-2ada-4b91-ab64-f382ef9f53a0"
+            }
+            """)
     Map<String, String> properties
 ) {
 
