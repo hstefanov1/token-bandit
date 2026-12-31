@@ -1,61 +1,52 @@
-# <TITLE_HERE>
+# token-bandit
 
-Short one-line description of what this project does.
+### Stealing tokens, one stream at a time 🤠
 
-## Requirements
+A ridiculously educational reactive Java microservice for streaming LLM responses. A big appetite for tokens!!
 
-- List dependencies (e.g., Java, Maven, etc.)
-- OS requirements if relevant
+Token Bandit is a learning project built with **Java and Quarkus**, exploring reactive programming, LLM integration and real-time response streaming.
+
+## What's the plan?
+
+- Accept prompts through a REST API.
+- Talk to an LLM.
+- Stream responses token by token.
+- Explore reactive programming with Mutiny.
+- Learn cool Java stuff along the way.
+
+## Tech Stack
+
+- Java
+- Quarkus
+- Mutiny
+- REST API
+- Server-Sent Events (SSE)
+- OpenAPI / Swagger UI
 
 ## Quick Start
 
-```bash
-mvn clean install
-java -jar target/JAR_NAME
-```
-
-## Project Structure
-
-Brief explanation of key folders/files.
-
-Example:
+Start the application in development mode:
 
 ```bash
-my-app/
-├── src/
-│   ├── main/
-│   │   └── java/
-│   │       └── io/github/stefshield/myapp/
-│   │           └── MyApp.java
-│   └── test/
-│       └── java/
-│           └── io/github/stefshield/myapp/
-│               └── MyAppTest.java
-├── README.md
-└── LICENSE
+./mvnw quarkus:dev
 ```
 
-## Building
+Swagger UI:
 
-Steps to build the project (if different from usage).
-
-Example:
-
-```bash
-mvn clean
-mvn install
+```text
+http://localhost:8080/q/swagger-ui
 ```
 
-## Usage
+## Mission
 
-How to run or use the project.
+Learn, experiment, break things, fix things, and hopefully steal a few tokens along the way.
 
-Example:
+**Warning:** No actual tokens were harmed during development.
 
-```bash
-java -jar target/JAR_NAME
-```
+---
+
+*Built for learning. Powered by curiosity. Driven by questionable naming decisions.* 🤠
 
 ## License
 
-MIT — free to use, modify, and distribute.
+[MIT](./LICENSE) — free to use, modify, and distribute.
