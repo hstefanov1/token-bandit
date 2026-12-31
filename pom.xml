@@ -3,14 +3,14 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>io.github.hstefanov1.tokenbandit</groupId>
   <artifactId>token-bandit</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1-SNAPSHOT</version>
   <packaging>quarkus</packaging>
 
   <scm>
     <connection>scm:git:git@github.com:hstefanov1/token-bandit.git</connection>
     <developerConnection>scm:git:git@github.com:hstefanov1/token-bandit.git</developerConnection>
     <url>https://github.com/hstefanov1/token-bandit</url>
-    <tag>token-bandit-1.0.0</tag>
+    <tag>HEAD</tag>
   </scm>
 
   <name>token-bandit</name>
