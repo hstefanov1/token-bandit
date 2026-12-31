@@ -7,6 +7,13 @@
   <version>1.0.0-SNAPSHOT</version>
   <packaging>quarkus</packaging>
 
+  <scm>
+    <connection>scm:git:git@github.com:hstefanov1/token-bandit.git</connection>
+    <developerConnection>scm:git:git@github.com:hstefanov1/token-bandit.git</developerConnection>
+    <url>https://github.com/hstefanov1/token-bandit</url>
+    <tag>HEAD</tag>
+  </scm>
+
   <name>token-bandit</name>
   <description>
     A ridiculously educational reactive Java microservice for streaming LLM responses. A big appetite for tokens!!
